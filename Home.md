@@ -1,1 +1,3 @@
 Welcome to the College-social-life-app wiki!
+
+<img width="1024" height="768" alt="Your paragraph text" src="https://github.com/user-attachments/assets/4c8866a9-4597-4376-b9ec-10499302573f" />
