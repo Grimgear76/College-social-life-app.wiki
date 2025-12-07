@@ -6,7 +6,7 @@ Welcome to the College-social-life-app wiki!
 
 
 User Stories 
-[user stories.pdf](https://github.com/user-attachments/files/24020503/user.stories.pdf)
+<img width="972" height="731" alt="user stories" src="https://github.com/user-attachments/assets/717c88ca-4c7f-459e-9ceb-651a6ffdf2ac" />
 
 
 Validation Sketch
