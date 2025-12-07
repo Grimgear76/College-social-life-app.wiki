@@ -5,7 +5,10 @@ Welcome to the College-social-life-app wiki!
 ![handshake eh3a-Ml1_1IcAgC](https://github.com/user-attachments/assets/c3aa68a0-6817-4740-bae6-13aa58c46f01)
 
 
-User Stories
+User Stories 
+[user stories.pdf](https://github.com/user-attachments/files/24020503/user.stories.pdf)
+
+
 Validation Sketch
 Creating Prototypes
 Weekly Workload / what we worked on or what we need to work on
