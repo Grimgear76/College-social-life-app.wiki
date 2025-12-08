@@ -44,6 +44,10 @@ add coding aspects sockets, api calls, states, redux store. explain all of them!
 <img width="800" height="596" alt="image" src="https://github.com/user-attachments/assets/a8ab88d3-da2e-4f9b-9404-2dbd8e9dba18" />
 <br>
 
+## API Calls
+<img width="831" height="617" alt="API CALL explain" src="https://github.com/user-attachments/assets/b2ef9a5f-744a-4a49-baec-f35a3f50c2fa" />
+<br>
+<br>
 
 # Problems
 talk about needing real-time updates using sockets and needing to switch from API calls to sockets
