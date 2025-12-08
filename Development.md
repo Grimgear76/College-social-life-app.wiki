@@ -11,3 +11,8 @@ HomePage:
 <img width="962" height="721" alt="homePage" src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" />
 ProfilePage:
 <img width="965" height="720" alt="ProfilePage" src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" />
+
+Website FlowChart
+<img width="962" height="723" alt="Website Flowchart" src="https://github.com/user-attachments/assets/35f13f94-21cd-4e3a-a20c-05cac76db38f" />
+
+
