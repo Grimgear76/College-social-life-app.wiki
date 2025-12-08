@@ -18,7 +18,10 @@ ProfilePage:
 <img width="965" height="720" alt="ProfilePage" src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" />
 
 
-Weekly Workload / what we worked on or what we need to work on
+
 UML diagrams (use case, class, sequence)
+System Architecture: High-level system diagram, Component descriptions, Tech stack choices (and why)
+Data Models
+
 
 user manual how to setup in setup page: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up 
