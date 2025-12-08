@@ -1,7 +1,7 @@
-# Setting up a personal website using College Social App github
+# Setting up College Social App 
 
 ## Local Setup
-
+### how to setup the college social app locally on your computer
 For this project, you need to set up a mongodb account.
 
 
