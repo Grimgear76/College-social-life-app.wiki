@@ -158,3 +158,9 @@ The website should appear.
 ### Hosting the College Social App Publicly
 
 The app can be hosted publicly using a **Cloudflare Tunnel**, which allows a local machine to be safely accessed from the internet without port forwarding or exposing your home network.
+
+- registered domain through cloudflare for $4.18
+- in cloudflare zero trust, clicked networks and then Connectors to create a tunnel
+- tunnel type is cloudflared, gave it a name and clicked to save tunnel
+- for installation, i clicked docker as my environment for easy deployment, copied the command and ran it in my terminal
+- after connection, I added the domain as the website I registered and for service made it http on localhost 3000. I chose http since cloudflare handles the https part
