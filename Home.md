@@ -11,8 +11,16 @@ User Stories
 Website FlowChart
 <img width="962" height="723" alt="Website Flowchart" src="https://github.com/user-attachments/assets/35f13f94-21cd-4e3a-a20c-05cac76db38f" />
 
-Validation Sketch
-Creating Prototypes
+Validation Sketch/ Prototype
+Login:
+<img width="963" height="726" alt="loginPage" src="https://github.com/user-attachments/assets/0c1b9ee9-4f8a-412c-bed0-4396725ef034" />
+HomePage:
+<img width="962" height="721" alt="homePage" src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" />
+ProfilePage:
+<img width="965" height="720" alt="ProfilePage" src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" />
+
+
 Weekly Workload / what we worked on or what we need to work on
 UML diagrams (use case, class, sequence)
-user manual how to setup in setup page
+
+user manual how to setup in setup page: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up 
