@@ -18,23 +18,3 @@ The Security aspect of our Project: https://github.com/Grimgear76/College-social
 In addition to exploring networking and security, this project also serves as a full-stack learning environment. It covers frontend development, backend architecture, real-time communication through WebSockets, and the operational aspects of deploying and maintaining a live application. This documentation explains the software development process used to build the project. It provides a clear reference for how the application evolved from initial concepts into a functioning website, detailing the workflows, design decisions, tools, and development methods that shaped the final system.  
 <br>
 Our development process: https://github.com/Grimgear76/College-social-life-app/wiki/Project's-Development
-
-
-
-
-
-
-
-  
-
-
-
-
-UML diagrams (use case, class, sequence)
-System Architecture: High-level system diagram, Component descriptions, Tech stack choices (and why)
-Data Models
-
-
-
- 
- 
