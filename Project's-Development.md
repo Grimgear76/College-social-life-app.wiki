@@ -31,12 +31,18 @@ This is our development journey!
 
 
 UML diagrams (use case, class, sequence)
-System Architecture: High-level system diagram, Component descriptions, Tech stack choices (and why)
-Data Models
+
+## System Architecture
+MERN stack: MongoDB, Express, React, Node.js
+<br>
+this stack uses the same language all the way through
+Asynchronous Operations  (add why)
+
 <br>
 <br>
-add architecture <br>
-add coding aspects sockets, api calls, states, redux store. explain all of them!
+## WebSockets
+
+
 
 <br>
 <br>
