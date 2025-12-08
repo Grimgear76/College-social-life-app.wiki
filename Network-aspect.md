@@ -1,5 +1,5 @@
 ## Cloudflare Tunnel setup
-### Setup of my local computer using Cloudflare Tunnel
+### Connection between a user and our personal server using Cloudflare Tunnel
 <img width="1024" height="768" alt="Your paragraph text" src="https://github.com/user-attachments/assets/4c8866a9-4597-4376-b9ec-10499302573f" />
 
 ## Cloudflare's Tunnel Diagram
