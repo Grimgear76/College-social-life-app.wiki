@@ -38,3 +38,6 @@ Data Models
 add architecture <br>
 add some coding aspects that are important
 
+
+# Problems
+talk about needing real-time updates using sockets and needing to switch from API calls to sockets
