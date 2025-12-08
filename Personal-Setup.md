@@ -158,7 +158,3 @@ The website should appear.
 ### Hosting the College Social App Publicly
 
 The app can be hosted publicly using a **Cloudflare Tunnel**, which allows a local machine to be safely accessed from the internet without port forwarding or exposing your home network.
-
----
-
-If you want this exported as a **downloadable README.md**, **PDF**, or **.docx**, just say the word.
