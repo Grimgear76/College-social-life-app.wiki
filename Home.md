@@ -7,4 +7,7 @@ System Architecture: High-level system diagram, Component descriptions, Tech sta
 Data Models
 
 
-user manual how to setup in setup page: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up 
+
+Our development process: https://github.com/Grimgear76/College-social-life-app/wiki/Development
+user manual how to setup your own website using this github: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up 
+The networking aspect of our Project: https://github.com/Grimgear76/College-social-life-app/wiki/Network-aspect
