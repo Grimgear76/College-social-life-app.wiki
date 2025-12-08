@@ -12,7 +12,7 @@ The networking aspect of our Project: https://github.com/Grimgear76/College-soci
 ### Security in a Self-Hosted Environment  
 Hosting the site on personal hardware provides real-world experience with protecting public-facing services and maintaining secure connections. This includes understanding attack surfaces such as open ports, exposed endpoints, insecure APIs, or weak authentication and teaches how to identify, minimize, and monitor those risks.It involves configuring Cloudflare’s security features to serve as critical layers of defense and learning the challenges of safely exposing backend services from a home network.  
 <br>
-The Security aspect of our Project: 
+The Security aspect of our Project: https://github.com/Grimgear76/College-social-life-app/wiki/Project's-Security
 
 ### Software Development Process  
 In addition to exploring networking and security, this project also serves as a full-stack learning environment. It covers frontend development, backend architecture, real-time communication through WebSockets, and the operational aspects of deploying and maintaining a live application. This documentation explains the software development process used to build the project. It provides a clear reference for how the application evolved from initial concepts into a functioning website, detailing the workflows, design decisions, tools, and development methods that shaped the final system.  
