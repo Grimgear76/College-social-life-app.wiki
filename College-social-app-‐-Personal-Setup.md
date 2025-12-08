@@ -17,5 +17,5 @@ Lastly, run **two** terminals, one using the command "npm start" in the **backen
 Now, when you type **localhost:3001** in your browser, you should see the website appear!
 
 ***
-
+## Online Setup
 How we did it using a CloudFlare Tunnel to host a private web server publicly, bypassing NAT restrictions.
