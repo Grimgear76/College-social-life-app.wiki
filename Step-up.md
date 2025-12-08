@@ -1,5 +1,8 @@
 #Local
 
+For this project, you need to set up a mongodb account.
+
+
 After Cloning the repo, use the command "npm install" in the **client** directory as well as the **backend** directory to download all packages needed for the website. 
 Next, add your own **.env** file in the **backend** that has: 
 
