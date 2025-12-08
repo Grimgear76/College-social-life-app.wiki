@@ -6,13 +6,17 @@ The purpose of this project is to build a fully functioning, real-time web appli
 
 ### Networking Fundamentals  
 This project serves as a practical experiment in how HTTP requests travel through the internet, how local services become publicly reachable, how ports and routing work, and how Cloudflare manages external traffic. By using Cloudflare Tunnel, the project highlights how modern infrastructure can dynamically route external traffic to a local machine, eliminate the need for static IPs or port forwarding, and reduce risk by keeping the home network shielded behind Cloudflare’s security layers. Through this setup, we gain a deeper understanding of how real-world web communication works, how requests are processed and forwarded, and how modern networking tools simplify what was traditionally a complex and error-prone hosting process.  
+<br>
 The networking aspect of our Project: https://github.com/Grimgear76/College-social-life-app/wiki/Network-aspect    
 
 ### Security in a Self-Hosted Environment  
 Hosting the site on personal hardware provides real-world experience with protecting public-facing services and maintaining secure connections. This includes understanding attack surfaces such as open ports, exposed endpoints, insecure APIs, or weak authentication and teaches how to identify, minimize, and monitor those risks.It involves configuring Cloudflare’s security features to serve as critical layers of defense and learning the challenges of safely exposing backend services from a home network.
+<br>
+The Security aspect of our Project: 
 
 ### Software Development Process  
 In addition to exploring networking and security, this project also serves as a full-stack learning environment. It covers frontend development, backend architecture, real-time communication through WebSockets, and the operational aspects of deploying and maintaining a live application. This documentation explains the software development process used to build the project. It provides a clear reference for how the application evolved from initial concepts into a functioning website, detailing the workflows, design decisions, tools, and development methods that shaped the final system.  
+<br>
 Our development process: https://github.com/Grimgear76/College-social-life-app/wiki/Development   
 
 
