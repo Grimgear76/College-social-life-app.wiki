@@ -36,8 +36,7 @@ Data Models
 <br>
 <br>
 add architecture <br>
-add some coding aspects that are important
-
+add coding aspects sockets, api calls, states, redux store. explain all of them!
 
 # Problems
 talk about needing real-time updates using sockets and needing to switch from API calls to sockets
