@@ -7,10 +7,8 @@ For this project, you need to set up a mongodb account.
 
 After Cloning the repo, use the command "npm install" in the **client** directory as well as the **backend** directory to download all packages needed for the website. 
 Next, add your own **.env** file in the **backend** that has: 
+<img width="836" height="167" alt="trash" src="https://github.com/user-attachments/assets/65b75a2c-855b-4ffa-af52-fa4b3138d6f7" />
 
-PORT = 3001;
-MONGO_URL = "<input mongodb url>"
-JWT_SECRET = "<input your own secret phrase>"
 
 Lastly, run **two** terminals, one using the command "npm start" in the **backend** directory, and the other using the command "npm run dev" in the **client** directory.
 
