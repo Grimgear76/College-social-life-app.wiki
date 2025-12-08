@@ -8,6 +8,6 @@ Data Models
 
 
 
-Our development process: https://github.com/Grimgear76/College-social-life-app/wiki/Development
-user manual how to setup your own website using this github: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up 
-The networking aspect of our Project: https://github.com/Grimgear76/College-social-life-app/wiki/Network-aspect
+Our development process: https://github.com/Grimgear76/College-social-life-app/wiki/Development  
+user manual how to setup your own website using this github: https://github.com/Grimgear76/College-social-life-app/wiki/Step-up   
+The networking aspect of our Project: https://github.com/Grimgear76/College-social-life-app/wiki/Network-aspect  
