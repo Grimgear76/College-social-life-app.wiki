@@ -4,14 +4,16 @@ This is our development journey!
 ## User Stories 
 <img width="772" height="531" alt="user stories" src="https://github.com/user-attachments/assets/717c88ca-4c7f-459e-9ceb-651a6ffdf2ac" />
 
+
+## Validation Sketch
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/0c1b9ee9-4f8a-412c-bed0-4396725ef034" width="300" />
-  <img src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" width="300" />
-  <img src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" width="300" />
+  <img src="https://github.com/user-attachments/assets/0c1b9ee9-4f8a-412c-bed0-4396725ef034" width="400" />
+  <img src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" width="400" />
+  <img src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" width="400" />
 </p>
 
 
-Website FlowChart
+## Website FlowChart
 <img width="962" height="723" alt="Website Flowchart" src="https://github.com/user-attachments/assets/35f13f94-21cd-4e3a-a20c-05cac76db38f" />
 
 
