@@ -1,7 +1,7 @@
 # Setting up College Social App 
 
 ## Local Setup
-### how to setup the college social app locally on your computer
+### how to setup the college social app localhost
 For this project, you need to set up a mongodb account.
 
 
@@ -18,4 +18,5 @@ Now, when you type **localhost:3001** in your browser, you should see the websit
 
 ***
 ## Online Setup
+### how to setup the college social app publicly  
 How we did it using a CloudFlare Tunnel to host a private web server publicly, bypassing NAT restrictions.
