@@ -48,6 +48,9 @@ add coding aspects sockets, api calls, states, redux store. explain all of them!
 <img width="831" height="617" alt="API CALL explain" src="https://github.com/user-attachments/assets/b2ef9a5f-744a-4a49-baec-f35a3f50c2fa" />
 <br>
 <br>
+An API call is a way for two computers or programs to communicate using a shared set of rules. These rules define what data is sent, how it’s formatted, and how each side should respond. In this example, our rule is that posts should be formatted to include a post id, user id, amount of likes, an array of comments, a picture path, and the description in that order. When the client sends a request, the server responds using this agreed-upon structure so the client knows how to interpret the data. If the data is missing required fields or formatted incorrectly, the API request will fail or return errors.
 
+
+<br>
 # Problems
 talk about needing real-time updates using sockets and needing to switch from API calls to sockets
