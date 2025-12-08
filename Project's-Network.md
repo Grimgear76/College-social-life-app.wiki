@@ -1,5 +1,5 @@
 ## Cloudflare Tunnel setup
-### Connection between a user and our personal server using Cloudflare Tunnel
+### Connection overview between a user and our personal server using Cloudflare Tunnel
 <img width="1024" height="768" alt="Your paragraph text" src="https://github.com/user-attachments/assets/4c8866a9-4597-4376-b9ec-10499302573f" />
 
 Since we used the Docker Cloudflare Tunnel, the initial connection was unable to access the host’s internal network because Docker is configured to look at its own network instead of the host’s network. By switching Docker to use the host network with a simple command, the container gained full visibility of the host’s network and services running on the host network. The Cloudflare Tunnel was then configured to forward all incoming traffic from the domain to localhost:3001, where the website is being hosted.
