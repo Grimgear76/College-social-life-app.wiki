@@ -34,6 +34,8 @@ UML diagrams (use case, class, sequence)
 
 ## System Architecture
 MERN stack: MongoDB, Express, React, Node.js
+<img width="629" height="476" alt="image" src="https://github.com/user-attachments/assets/a3bbc31b-8dea-4e9b-8a68-595540bed3ac" />
+
 <br>
 this stack uses the same language all the way through
 Asynchronous Operations  (add why)
