@@ -2,8 +2,8 @@
 
 ## Local Setup
 ### how to setup the college social app localhost
-For this project, you need to set up a mongodb account.
-
+For this project, you need to set up a mongodb account. <br>
+It is recommended to do this on your local machine and not through github codespace!
 
 After Cloning the repo, use the command "npm install" in the **client** directory as well as the **backend** directory to download all packages needed for the website. 
 Next, add your own **.env** file in the **backend** that has:  
