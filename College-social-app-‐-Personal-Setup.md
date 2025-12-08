@@ -1,4 +1,6 @@
-#Local
+# Setting up a personal website using College Social App github
+
+## Local Setup
 
 For this project, you need to set up a mongodb account.
 
