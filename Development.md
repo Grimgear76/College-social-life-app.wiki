@@ -6,11 +6,23 @@ This is our development journey!
 
 
 ## Validation Sketch
-<p float="left">
-  <img src="https://github.com/user-attachments/assets/0c1b9ee9-4f8a-412c-bed0-4396725ef034" width="400" />
-  <img src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" width="400" />
-  <img src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" width="400" />
-</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0c1b9ee9-4f8a-412c-bed0-4396725ef034" width="400" /><br>
+      <strong>Login Page</strong>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d2138268-34b5-4008-b6c3-ce4413c30fda" width="400" /><br>
+      <strong>Home Page</strong>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/18559950-8422-47f8-8b10-15d30dc7498a" width="400" /><br>
+      <strong>Profile Page</strong>
+    </td>
+  </tr>
+</table>
 
 
 ## Website FlowChart
