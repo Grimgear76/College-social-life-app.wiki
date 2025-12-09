@@ -226,7 +226,7 @@ Give the tunnel a name and click **Save Tunnel**:
 
 When prompted for the installation method, select **Docker**:
 
-<img width="1869" height="807" alt="environmentChooseClouflareTunnel" src="https://github.com/user-attachments/assets/faddc4f3-0d1d-46f3-acb2-2929f8d51ebc" />
+<img width="1869" height="807" alt="environmentChooseClouflareTunnel" src="https://github.com/user-attachments/assets/b0dab5a2-0fb2-48bf-b6f6-bc8ddef4973b" />
 <br>
 
 Cloudflare provides a Docker command:
