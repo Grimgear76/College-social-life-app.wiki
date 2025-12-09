@@ -1,5 +1,3 @@
-This is our development journey!
-
 
 ## User Stories 
 <img width="772" height="531" alt="user stories" src="https://github.com/user-attachments/assets/717c88ca-4c7f-459e-9ceb-651a6ffdf2ac" />
