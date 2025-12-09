@@ -312,8 +312,9 @@ In your **backend server**, disable Helmet’s CSP:
 * Save all settings
 * Your Cloudflare Tunnel is now active
 * Visit your domain
-* **Even though your website is hosted through Cloudflare, it is not secure from threats visit the security page to learn more: **
+ ## Even though your website is hosted through Cloudflare, it is not secure from threats visit the security page to learn more:
 https://github.com/Grimgear76/College-social-life-app/wiki/Project's-Security
+<br>
 Your locally running app should now load securely over HTTPS.
 
 ---
