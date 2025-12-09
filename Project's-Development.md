@@ -32,25 +32,99 @@ This is our development journey!
 
 UML diagrams (use case, class, sequence)
 
-## System Architecture
-MERN stack: MongoDB, Express, React, Node.js
+
+---
+
+## **System Architecture**
+
+### **MERN Stack: MongoDB, Express, React, Node.js**
+
 <img width="629" height="476" alt="image" src="https://github.com/user-attachments/assets/a3bbc31b-8dea-4e9b-8a68-595540bed3ac" />
+<br>
 
-<br>
-this stack uses the same language all the way through
-Asynchronous Operations  (add why)
+The MERN stack provides a full JavaScript environment across the frontend, backend, and database. This makes development faster, more consistent, and easier to maintain.
 
-<br>
-<br>
+---
+
+## **Why MERN for This Project**
+
+### **1. One Language Everywhere**
+
+MERN uses JavaScript throughout the entire system. This means:
+
+* Faster development
+* Easier debugging
+* Smooth data flow (JSON → JSON → JSON)
+
+### **2. Asynchronous, Real-Time Friendly**
+
+Node.js is asynchronous and non-blocking, which makes it perfect for:
+
+* Live updates
+* Messaging
+* Notifications
+* Frequent API requests
+
+This matches how a social app behaves.
+
+### **3. Flexible & Scalable**
+
+MongoDB allows flexible document structures, which is ideal for evolving social data like posts, comments, and user profiles.
+
+Both Node.js and MongoDB scale horizontally, meaning the app can grow with more users.
+
+### **4. Strong UI Performance**
+
+React is optimized for dynamic interfaces, fast rendering, and smooth page interactions—key features for a social feed.
+
+---
+
+## **Advantages**
+
+* One language (JavaScript) across the full stack
+* Great for real-time features (Socket.io, updates, notifications)
+* Flexible data storage with MongoDB
+* Easy scaling for future growth
+* Large ecosystem and community support
+
+---
+
+## **Disadvantages**
+
+* MongoDB isn’t ideal for heavy relational or financial data
+* React and state management can be complex
+* Node.js struggles with CPU-heavy tasks
+* Schema flexibility in MongoDB can lead to inconsistent data if not structured well
+
+---
+
+## **Why MERN Fits This Project**
+
+The MERN stack aligns well with the goals of the College Social App:
+
+* **Fast development**
+* **Interactive, real-time interface**
+* **Evolving user-generated content**
+* **Easy scalability for more users**
+* **Smooth integration between frontend and backend**
+
+It provides a modern, efficient, and future-proof foundation for a social web application.
+
+---
+
 ## WebSockets
+<img width="800" height="480" alt="675876d2c1b4c2e19199ea4d_63fe488452cc63cf1cb0ae45_148 2" src="https://github.com/user-attachments/assets/1f89a908-629e-4019-a091-df35949e26b1" />
 
 
-<br>
-<br>
+### how websockets communicate: 
+<img width="932" height="676" alt="websocketComms" src="https://github.com/user-attachments/assets/445ab37a-2495-4fa2-a6a4-3bfe480f523b" />
+
+---
 ## Redux Store and States
 <img width="800" height="596" alt="image" src="https://github.com/user-attachments/assets/a8ab88d3-da2e-4f9b-9404-2dbd8e9dba18" />
 <br>
 
+---
 ## API Calls
 <img width="831" height="617" alt="API CALL explain" src="https://github.com/user-attachments/assets/b2ef9a5f-744a-4a49-baec-f35a3f50c2fa" />
 <br>
