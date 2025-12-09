@@ -242,7 +242,8 @@ docker run --network host cloudflare/cloudflared:latest tunnel --no-autoupdate r
 ```
 
 Run this in the terminal of your machine.
-
+<br>
+When your machine is connected to the tunnel, under connectors, you should see that cloudflare sees the connection
 ---
 
 ## **4. Configure the Public URL**
