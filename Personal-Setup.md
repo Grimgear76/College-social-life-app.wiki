@@ -1,7 +1,3 @@
-Got you — here is **one single clean Markdown file**, with **zero extra commentary**, ready to **copy-paste directly** into a README.md.
-
----
-
 # Setting up the College Social App
 
 ## Local Setup
