@@ -268,7 +268,7 @@ You select **HTTP** because Cloudflare handles all HTTPS security at the edge an
 
 ## **5. Adding the API URL**
 
-When your frontend is loaded in a client’s browser, using `localhost:3000` or `localhost:3001` will break — because it points to *their* computer.
+When your frontend is loaded in a client’s browser, using API Calls to `localhost` will break — because it points to *their* computer.
 
 To fix this, use the Cloudflare domain in your API URL.
 
@@ -312,7 +312,8 @@ In your **backend server**, disable Helmet’s CSP:
 * Save all settings
 * Your Cloudflare Tunnel is now active
 * Visit your domain
-
+* **Even though your website is hosted through Cloudflare, it is not secure from threats visit the security page to learn more: **
+https://github.com/Grimgear76/College-social-life-app/wiki/Project's-Security
 Your locally running app should now load securely over HTTPS.
 
 ---
