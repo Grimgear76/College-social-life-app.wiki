@@ -261,8 +261,9 @@ To fix this, use the Cloudflare domain in your API URL.
 Create a `.env` file in your frontend:
 
 ```
-API_URL="https://your-cloudflare-domain"
+API_URL=https://your-cloudflare-domain
 ```
+DO NOT PUT "" FOR YOUR API_URL 
 
 <img width="793" height="441" alt="frontendENVFile" src="https://github.com/user-attachments/assets/6f733775-fae2-4a60-9f8b-3b53abd69a41" />
 <br>
